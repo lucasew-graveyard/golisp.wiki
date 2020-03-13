@@ -1,3 +1,6 @@
+
+![comic](https://imgs.xkcd.com/comics/lisp_cycles.png)
+
 Golisp (Go + LISP) é uma linguagem interpretada incorporável em programas Go. É uma linguagem baseada nas ideias do LISP (LISt Processor). O objetivo principal desta é de scripting em programas em Go. Testes estão sendo feitos para uma integração com persistência de bancos de dados. Qualquer feedback construtivo é muito bem vindo. A linguagem, por mais que funcione, ainda está em maturidade experimental. Coisas podem quebrar e mudar a qualquer momento.
 
 Para lidar com os componentes nativos da linguagem esta utiliza muito type casting e reflection. Ao criar uma função golisp em go esta tem que seguir uma assinatura predefinida ou o valor será interpretado errado.
